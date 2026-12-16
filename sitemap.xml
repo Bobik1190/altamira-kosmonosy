@@ -1,14 +1,22 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="https://www.altamirakosmonosy.cz/sitemaps_xsl.xsl"?>
-<sitemapindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/siteindex.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<sitemap>
-<loc>https://www.altamirakosmonosy.cz/post-sitemap1.xml</loc>
-<lastmod>2026-08-22T17:50:33+00:00</lastmod>
-</sitemap>
-<sitemap>
-<loc>https://www.altamirakosmonosy.cz/page-sitemap1.xml</loc>
-<lastmod>2025-09-13T09:25:10+00:00</lastmod>
-</sitemap>
-<sitemap>
-<loc>https://www.altamirakosmonosy.cz/category-sitemap1.xml</loc>
-</sitemap>
-</sitemapindex>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.altamirakosmonosy.cz/akce/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/aktuality/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/bronzovna/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/carodejnice-2025/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/category/akce/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/fotky/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/historie/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/hut/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/kontakty/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/o-nas/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/pomoz-nam-opravit-skanzen-altamira/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/praveky-festival/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/praveky-festival-2026/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/sklarska-hut/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/taborovy-zdravotnik/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/wiki/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/wiki/keramicka-dilna/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.altamirakosmonosy.cz/wiki/pekarna/</loc><lastmod>2026-12-16</lastmod></url>
+</urlset>

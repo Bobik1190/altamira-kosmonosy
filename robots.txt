@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+
+# soubory pro správce webu, ne pro vyhledávače
+Disallow: /.agents/
+Disallow: /AGENTS.md
+Disallow: /NAVOD.md
+Disallow: /PROMPT_PRO_CODEX.md
+Disallow: /Navod_Codex_Altamira.pdf
+
+Sitemap: https://www.altamirakosmonosy.cz/sitemap.xml
