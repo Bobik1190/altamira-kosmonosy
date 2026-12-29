@@ -35,6 +35,7 @@
 
   function showBar() {
     if (document.getElementById("cookie-lista")) return;
+    var privacy = document.querySelector('a[href$="ochrana-osobnich-udaju/index.html"]');
     var bar = document.createElement("div");
     bar.id = "cookie-lista";
     bar.setAttribute("role", "dialog");
@@ -44,7 +45,8 @@
       "font:15px/1.45 system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:12px;align-items:center";
     bar.innerHTML =
       '<p style="margin:0;flex:1 1 280px">Rádi bychom používali analytické cookies (Google Analytics), ' +
-      "abychom věděli, kolik lidí web navštěvuje. Bez vašeho souhlasu je nezapneme.</p>" +
+      "abychom věděli, kolik lidí web navštěvuje. Bez vašeho souhlasu je nezapneme." +
+      (privacy ? ' <a href="' + privacy.getAttribute("href") + '" style="color:inherit">Více informací</a>' : "") + "</p>" +
       '<div style="display:flex;gap:8px;flex-wrap:wrap">' +
       '<button type="button" data-v="ne" style="padding:9px 16px;border-radius:8px;border:1px solid #313131;background:#fff;color:#313131;cursor:pointer;font:inherit">Odmítnout</button>' +
       '<button type="button" data-v="ano" style="padding:9px 16px;border-radius:8px;border:1px solid #313131;background:#313131;color:#fff;cursor:pointer;font:inherit">Přijmout</button>' +
@@ -57,6 +59,11 @@
   }
 
   function addFooterLink() {
+    var links = document.querySelectorAll("[data-cookie-nastaveni]");
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener("click", function (e) { e.preventDefault(); showBar(); });
+    }
+    if (links.length) return;
     var footer = document.querySelector("footer");
     if (!footer) return;
     var p = document.createElement("p");
